@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rakshana R | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- HOME SECTION -->
+        <section class="home">
+            <h1>RAKSHANA R</h1>
+            <h3>B.Tech Information Technology Student</h3>
+            <p>
+                I am a first-year Information Technology engineering student who is curious 
+                about technology and passionate about creativity. I enjoy learning new tools, 
+                improving my skills step by step, and building a strong foundation in both 
+                design and technical areas.
+            </p>
+        </section>
+
+        <!-- ABOUT ME SECTION -->
+        <section class="about">
+            <h2>About Me</h2>
+            <p>
+                I am currently pursuing B.Tech in Information Technology at Bannari Amman 
+                Institute of Technology, Sathy, Tamil Nadu.
+            </p>
+            <p>
+                I have a strong interest in UI/UX design, coding, and creative designing. 
+                Along with my academics, I actively work on improving my practical skills 
+                through self-learning and hands-on practice.
+            </p>
+            <p>
+                My goal is to secure an internship where I can apply what I have learned, 
+                gain real-world exposure, and continuously grow my technical and creative abilities.
+            </p>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section class="skills">
+            <h2>Skills</h2>
+
+            <h3>Technical Skills</h3>
+            <ul>
+                <li>C</li>
+                <li>C++</li>
+                <li>Python</li>
+                <li>Canva (Designing posters, social media content)</li>
+                <li>UI Design (Currently learning fundamentals)</li>
+            </ul>
+
+            <h3>Other Skills</h3>
+            <ul>
+                <li>Typewriting – English Junior Level (Certified)</li>
+                <li>Creativity and visual thinking</li>
+                <li>Time management and consistency</li>
+                <li>Willingness to learn new technologies</li>
+            </ul>
+        </section>
+
+        <!-- CERTIFICATES SECTION -->
+        <section class="certificates">
+            <h2>Certificates</h2>
+            <ul>
+                <li>Canva Design Certificate</li>
+                <li>Typewriting English Junior – First Class with Distinction</li>
+            </ul>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="contact">
+            <h2>Contact</h2>
+            <p><strong>Email:</strong> rakshanarajagopal93@gmail.com</p>
+            <p><strong>LinkedIn:</strong> rakshana_rajagopal</p>
+            <p><strong>Instagram:</strong> its_rakshu_1819</p>
+        </section>
+
+    </div>
+
+</body>
+</html>
